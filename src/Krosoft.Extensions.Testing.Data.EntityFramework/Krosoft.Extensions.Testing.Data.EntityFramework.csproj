@@ -10,8 +10,8 @@
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="Krosoft.Extensions.Data.Abstractions" Version="2026.11.28.14376" />
-		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework" Version="2026.11.28.14376" />
+		<PackageReference Include="Krosoft.Extensions.Data.Abstractions" Version="2026.12.3.14610" />
+		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework" Version="2026.12.3.14610" />
 		<PackageReference Include="LinqKit.Core" Version="1.3.2" />
 	</ItemGroup>
 	<ItemGroup>

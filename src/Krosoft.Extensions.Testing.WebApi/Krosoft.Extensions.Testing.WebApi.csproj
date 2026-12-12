@@ -17,7 +17,7 @@
 	<ItemGroup>
 		<PackageReference Include="MediatR" Version="12.5.0" />
 		<PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
-		<PackageReference Include="Krosoft.Extensions.WebApi" Version="2026.12.11.14967" />
+		<PackageReference Include="Krosoft.Extensions.WebApi" Version="2026.12.11.15039" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\Krosoft.Extensions.Testing\Krosoft.Extensions.Testing.csproj" />

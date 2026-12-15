@@ -15,6 +15,7 @@
     <Project Path="src/Krosoft.Extensions.Testing/Krosoft.Extensions.Testing.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Krosoft.Extensions.Testing.Data.EntityFramework.Tests/Krosoft.Extensions.Testing.Data.EntityFramework.Tests.csproj" />
     <Project Path="tests/Krosoft.Extensions.Testing.Tests/Krosoft.Extensions.Testing.Tests.csproj" />
   </Folder>
 </Solution>

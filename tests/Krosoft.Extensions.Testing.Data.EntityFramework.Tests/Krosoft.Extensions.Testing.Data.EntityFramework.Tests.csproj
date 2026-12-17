@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
-    <PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.9.14810" />
+    <PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.17.15220" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Krosoft.Extensions.Testing.Data.EntityFramework\Krosoft.Extensions.Testing.Data.EntityFramework.csproj" />
